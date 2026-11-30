@@ -3,5 +3,13 @@
     --color-text: #ffffff;
     --color-text-logo: #ff57ee;
     --color-button: #444444;
-    --color-button-hover: ;
+    --color-button-border: #666666;
+    --color-button-login: #cccccc;
+    --color-button-hover: #ff57ee;
+    --font-size-1: 20px;
+    --font-size-2: 24px;
+    --font-size-3: 32px;
+    --font-size-4: 36px;
+    --container-width: 1440px;
+    --container-pading: 80px;
 }
