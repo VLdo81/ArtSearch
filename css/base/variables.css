@@ -10,6 +10,11 @@
     --font-size-2: 24px;
     --font-size-3: 32px;
     --font-size-4: 36px;
+    --font-family-base-1: "OpenSans";
+    --font-family-base-2: "Montserrat";
+    --line-height: 27px;
+    --line-height-large: 37px;
     --container-width: 1440px;
     --container-pading: 80px;
+    --container-gutter: 24px;
 }
