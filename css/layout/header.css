@@ -4,6 +4,8 @@
     align-items: center;
     border-bottom: solid 1px var(--color-text);
     padding-inline: 20px;
+    padding-block: 5px;
+    font-family: var(--font-family-base-1);
 }
 .header__left {
     display: flex;
@@ -21,8 +23,26 @@
 .header__name{
     display: flex;
     align-items: center;
+    color: var(--color-text-logo);
 }
 .header__search {
     display: flex;
     align-items: center;
+}
+.header__search input {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-size: var(--font-size-1);
+    border: solid 1px var(--color-text);
+    width: 230px;
+    height: 40px;
+    box-sizing: border-box;
+}
+.header__search input:focus {
+    outline: none;
+}
+.header__search input::placeholder {
+    color: var(--color-text);
+    font-size: var(--font-size-2);
+    padding-left: 10px;
 }
