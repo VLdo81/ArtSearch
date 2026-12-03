@@ -1,8 +1,9 @@
 .header {
     display: flex;
     justify-content: space-between;
-    border-bottom: 1px;
-    border-color: var(--color-text);
+    align-items: center;
+    border-bottom: solid 1px var(--color-text);
+    padding-inline: 20px;
 }
 .header__left {
     display: flex;
@@ -13,4 +14,15 @@
     display: flex;
     flex-direction: row;
     gap: 24px;
+}
+.header__logo {
+    width: 48px;
+}
+.header__name{
+    display: flex;
+    align-items: center;
+}
+.header__search {
+    display: flex;
+    align-items: center;
 }
