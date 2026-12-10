@@ -1,0 +1,9 @@
+.navigation__nav {
+    margin-inline: var(--container-marging);
+    padding-block: 20px;
+}
+ul {
+    display: flex;
+    flex-direction: row;
+    gap: var(--container-gutter);
+}

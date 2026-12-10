@@ -10,12 +10,12 @@
 .header__left {
     display: flex;
     flex-direction: row;
-    gap: 24px;
+    gap: var(--container-gutter);
 }
 .header__right {
     display: flex;
     flex-direction: row;
-    gap: 24px;
+    gap: var(--container-gutter);;
 }
 .header__logo {
     width: 48px;

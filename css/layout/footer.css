@@ -2,11 +2,12 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 24px;
+    gap: var(--container-gutter);
     border-top: solid 1px var(--color-text);
     height: 60px;
 }
 .footer__text {
     font-family: var(--font-family-base-1);
+    
     font-size: var(--font-size-2);
 }
