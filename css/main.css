@@ -3,3 +3,5 @@
 @import url("base/fonts.css");
 @import url("base/base.css");
 @import url("layout/header.css");
+@import url("layout/footer.css");
+@import url("components/menu.css");

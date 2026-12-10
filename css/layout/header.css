@@ -46,3 +46,21 @@
     font-size: var(--font-size-2);
     padding-left: 10px;
 }
+.header__avatar {
+    width: 45px;
+}
+.header__registration {
+    display: flex;
+    align-items: center;
+    transition-property: background-color;
+    transition-duration: 150ms;
+}
+.header__login {
+    display: flex;
+    align-items: center;
+    transition-property: background-color;
+    transition-duration: 150ms;
+}
+.header__registration:hover, .header__login:hover {
+    background-color: var(--color-text-logo);
+}
