@@ -7,3 +7,13 @@ ul {
     flex-direction: row;
     gap: var(--container-gutter);
 }
+.navigation__button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-button);
+    width: 120px;
+    height: 40px;
+    border: solid 2px var(--color-text);
+    font-family: var(--font-family-base-2);
+}
