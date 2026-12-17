@@ -1,8 +1,8 @@
 .cards {
-    display: flex;
-    flex-direction: row;
+    display: grid;
     margin-inline: var(--container-marging);
     gap: var(--container-gutter);
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
 }
 .cards__art {
     width: 300px;
