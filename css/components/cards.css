@@ -1,0 +1,37 @@
+.cards {
+    display: flex;
+    flex-direction: row;
+    margin-inline: var(--container-marging);
+    gap: var(--container-gutter);
+}
+.cards__art {
+    width: 300px;
+    height: 240px;
+    font-family: var(--font-family-base-1);
+    font-size: var(--font-size-1);
+}
+.cards__image {
+    width: 300px;
+    height: 170px;
+}
+.cards__image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+.cards__down {
+    display: flex;
+    justify-content: space-between;
+}
+.cards__name-and-author {
+    display: flex;
+    flex-direction: column;
+}
+.cards__rating {
+    display: flex;
+}
+.cards__rating img {
+    width: 30px;
+    height: 30px;
+}

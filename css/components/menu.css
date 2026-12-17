@@ -16,4 +16,9 @@ ul {
     height: 40px;
     border: solid 2px var(--color-text);
     font-family: var(--font-family-base-2);
+    transition-property: background-color;
+    transition-duration: 150ms;
+}
+.navigation__button:hover {
+    background-color: var(--color-text-logo);
 }
